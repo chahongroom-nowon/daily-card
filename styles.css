@@ -1,0 +1,97 @@
+/* 전체 컨테이너 */
+.clean-table-container {
+    margin: 20px;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", sans-serif;
+    border: 1px solid #f1f3f5;
+    z-index: 9999;
+    position: relative;
+}
+
+/* 헤더 영역 */
+.clean-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #f8f9fa;
+}
+
+.clean-title {
+    font-size: 22px;
+    font-weight: 800;
+    color: #343a40;
+}
+
+.clean-count {
+    background: #e7f5ff;
+    color: #1971c2;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* 테이블 스타일 */
+.clean-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.clean-table th {
+    background: #f8f9fa;
+    color: #868e96;
+    font-weight: 600;
+    padding: 12px;
+    text-align: center;
+}
+
+.clean-table td {
+    padding: 14px 12px;
+    border-bottom: 1px solid #f1f3f5;
+    vertical-align: middle;
+}
+
+/* 데이터 셀 스타일 */
+.name-cell {
+    font-weight: 700;
+    color: #495057;
+    font-size: 15px;
+    text-align: center;
+}
+
+.menu-cell {
+    color: #868e96;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.money {
+    text-align: right;
+    font-family: 'Roboto Mono', monospace; /* 숫자 전용 폰트 */
+    font-weight: 500;
+}
+
+.card { color: #228be6; }
+.cash { color: #40c057; }
+.pay { color: #fab005; }
+.total { color: #343a40; font-weight: 700; }
+.zero { color: #dee2e6; font-weight: normal; }
+
+/* 합계 행 스타일 */
+.total-row {
+    background: #f8f9fa;
+    font-weight: 800;
+    font-size: 16px;
+}
+
+.total-row td {
+    padding: 20px 12px;
+    color: #212529;
+    border-top: 2px solid #ced4da;
+}

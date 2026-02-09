@@ -1,0 +1,15 @@
+{
+    "manifest_version": 3,
+    "name": "카드 매출 안맞을 때",
+    "version": "1.0",
+    "description": "카드 매출 안맞을 때",
+    "content_scripts": [
+      {
+        "matches": ["*://*.handsos.com/*"],
+        "js": ["content.js"],
+        "css": ["styles.css"],
+        "all_frames": true,
+        "run_at": "document_idle"
+      }
+    ]
+  }
